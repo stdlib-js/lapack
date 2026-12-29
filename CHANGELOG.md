@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-23)
+## Unreleased (2026-12-29)
 
 <section class="features">
 
@@ -63,6 +63,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`31fd4ed`](https://github.com/stdlib-js/stdlib/commit/31fd4ed6978e4fe78b2d3383899b3da218113148) - **bench:** ensure all matrix elements are initialized [(#17822)](https://github.com/stdlib-js/stdlib/pull/17822) _(by Aryan Sharma)_
 -   [`5c704cb`](https://github.com/stdlib-js/stdlib/commit/5c704cbcb07a3a9bdb67520d7e1bad580e5f3d0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`3881298`](https://github.com/stdlib-js/stdlib/commit/388129848c187db1174c5a23006f56ec09ccfea7) - **refactor:** update `lapack/base/dlassq` to use separate output arrays [(#15668)](https://github.com/stdlib-js/stdlib/pull/15668) _(by Ujjwal Verma, Athan Reines)_
@@ -112,9 +113,10 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 8 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
 -   Aayush Khanna
+-   Abhay Siri A M
 -   Aryan Sharma
 -   Athan Reines
 -   Kanika Sharma
