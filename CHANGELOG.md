@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-29)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
@@ -27,6 +27,7 @@
 
 ### Bug Fixes
 
+-   [`f375f39`](https://github.com/stdlib-js/stdlib/commit/f375f3915df52f7fdf023c2a25d33d93deffbcf6) - return output matrix unchanged when M or N is nonpositive [(#18039)](https://github.com/stdlib-js/stdlib/pull/18039)
 -   [`fa17ce3`](https://github.com/stdlib-js/stdlib/commit/fa17ce33010f7158363becd02e0545c35a548e97) - address off-by-one indexing bug [(#13436)](https://github.com/stdlib-js/stdlib/pull/13436)
 
 </section>
@@ -63,6 +64,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`f375f39`](https://github.com/stdlib-js/stdlib/commit/f375f3915df52f7fdf023c2a25d33d93deffbcf6) - **fix:** return output matrix unchanged when M or N is nonpositive [(#18039)](https://github.com/stdlib-js/stdlib/pull/18039) _(by Aryan Sharma)_
 -   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
 -   [`31fd4ed`](https://github.com/stdlib-js/stdlib/commit/31fd4ed6978e4fe78b2d3383899b3da218113148) - **bench:** ensure all matrix elements are initialized [(#17822)](https://github.com/stdlib-js/stdlib/pull/17822) _(by Aryan Sharma)_
 -   [`5c704cb`](https://github.com/stdlib-js/stdlib/commit/5c704cbcb07a3a9bdb67520d7e1bad580e5f3d0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
